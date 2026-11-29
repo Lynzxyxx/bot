@@ -55,6 +55,7 @@
     "tough-cookie": "^5.1.2",
     "undici": "^7.22.0",
     "yt-search": "^2.13.1",
-    "telegram": "^2.26.0"
+    "telegram": "^2.26.0",
+    "ioredis": "^5.4.1"
   }
 }
