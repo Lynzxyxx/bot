@@ -59,6 +59,8 @@
     "ioredis": "^5.4.1",
     "input": "latest",
     "os": "^0.1.2",
-    "perf_hooks": "latest"
+    "perf_hooks": "latest",
+    "@sparticuz/chromium": "^131.0.1",
+    "puppeteer-core": "^23.11.1"
   }
 }
